@@ -1,0 +1,47 @@
+[
+  {
+    "query": "Which four functions organize AI risk management activities in the NIST AI RMF Core?",
+    "relevant_ids": ["f307d13e-1287-43fb-b1cb-7e40a00aa524"],
+    "answer_terms": ["govern", "map", "measure", "manage"]
+  },
+  {
+    "query": "What does MAP 3.5 say about processes for human oversight?",
+    "relevant_ids": ["c0c7d334-a438-4714-9dd7-16e4c60d7667"],
+    "answer_terms": ["map 3.5", "human oversight"]
+  },
+  {
+    "query": "What characteristics does NIST list for trustworthy AI systems?",
+    "relevant_ids": ["e578cdc7-6848-4871-a9a4-097f179caae2"],
+    "answer_terms": ["valid and reliable", "safe", "secure and resilient"]
+  },
+  {
+    "query": "How much did inference cost for GPT-3.5-level performance fall between November 2022 and October 2024?",
+    "relevant_ids": ["f5361bc7-02c7-47c2-bb74-950691b10230"],
+    "answer_terms": ["280-fold"]
+  },
+  {
+    "query": "How much private AI investment occurred in the United States in 2024?",
+    "relevant_ids": ["120906f4-3077-4bd1-86b9-8d070dab63c9"],
+    "answer_terms": ["$109.1 billion"]
+  },
+  {
+    "query": "How much did performance improve on MMMU, GPQA, and SWE-bench in one year?",
+    "relevant_ids": ["7cc97320-dbd0-48aa-8170-27091b2e0028"],
+    "answer_terms": ["18.8", "48.9", "67.3"]
+  },
+  {
+    "query": "How many AI-enabled medical devices did the FDA approve in 2023?",
+    "relevant_ids": ["9cdc44ee-4e66-4c6f-b150-a0567a829877"],
+    "answer_terms": ["223", "2023"]
+  },
+  {
+    "query": "What share of notable AI models in 2024 came from industry?",
+    "relevant_ids": ["712fcd69-bcca-449b-92c3-ceb9c8c78bb0"],
+    "answer_terms": ["nearly 90%", "industry"]
+  },
+  {
+    "query": "What fraction of countries offer or plan to offer K-12 computer science education?",
+    "relevant_ids": ["bcbf041a-b4b6-4257-b4f4-f08b049ee82a"],
+    "answer_terms": ["two-thirds", "countries"]
+  }
+]

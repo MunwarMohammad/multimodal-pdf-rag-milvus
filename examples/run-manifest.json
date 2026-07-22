@@ -1,0 +1,28 @@
+{
+  "corpus": {
+    "documents": 2,
+    "pages": 505,
+    "tables": 722,
+    "images": 254,
+    "semantic_chunks": 1922
+  },
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "vector_database": "Milvus standalone 2.5.4",
+  "collections": {
+    "pdf_rag_flat": {"index_type": "FLAT", "rows": 1922, "state": "Finished"},
+    "pdf_rag_hnsw": {"index_type": "HNSW", "rows": 1922, "state": "Finished"},
+    "pdf_rag_ivf": {"index_type": "IVF_FLAT", "rows": 1922, "state": "Finished"}
+  },
+  "retrieval": {
+    "metric": "COSINE",
+    "top_k": 5,
+    "reranker": "hybrid normalized vector score plus BM25",
+    "fastest_index": "IVF_FLAT"
+  },
+  "generation": {
+    "model": "google/flan-t5-small",
+    "method": "deterministic top-three evidence generation with majority voting",
+    "answer": "$33.9 billion"
+  },
+  "docx_visual_qa": "passed"
+}

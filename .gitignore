@@ -1,0 +1,33 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Downloaded documents and generated artifacts
+data/pdfs/*
+!data/pdfs/.gitkeep
+work/
+outputs/
+models/
+
+# Milvus, MinIO, and etcd local state
+volumes/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp

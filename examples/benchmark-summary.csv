@@ -1,0 +1,4 @@
+index,mean_latency_ms,p95_latency_ms,ann_recall_at_5,answer_accuracy_at_5,mrr,repetitions
+FLAT,0.891,1.354,1.000,1.000,0.889,100
+HNSW,0.788,1.123,1.000,1.000,0.889,100
+IVF_FLAT,0.746,0.995,1.000,1.000,0.889,100

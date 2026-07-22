@@ -1,0 +1,6 @@
+[
+  {
+    "query": "Replace this with a question whose answer occurs in the corpus",
+    "relevant_ids": ["replace-with-a-chunk-id-from-work/chunks.jsonl"]
+  }
+]
